@@ -1,16 +1,14 @@
-## Hi there 👋
+<!-- profile:generated -->
+# Hi, I'm Hayongss
 
-<!--
-**Hayongss/Hayongss** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mainly writing Hayongss; occasionally documenting what I learn.
 
-Here are some ideas to get you started:
+### Currently working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Building and documenting small projects.
+
+<img src="https://github-readme-stats.vercel.app/api?username=Hayongss&show_icons=true&hide_title=true&theme=github_dark" height="150" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hayongss&layout=compact&theme=github_dark" height="150" />
+
+![Profile views](https://komarev.com/ghpvc/?username=Hayongss&color=3776AB)
